@@ -63,7 +63,7 @@ but as Tony Stark said:
 
 ---
 
-### Enjoy this random dev quote i wish i had wrote:
+### Enjoy this random dev quote i wish i had written:
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 </div>
