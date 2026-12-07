@@ -1,4 +1,4 @@
-# About me:
+# About me
 
 <img src="https://github.com/Nicki-28/Nicki-28/blob/2bf165b240d73d9f2ec52cad5e8900710d89d2b7/octo.png?raw=true" align="right" width="280" alt="Octocat" />
 
@@ -8,57 +8,62 @@ I’m passionate about building technology that truly matters, and I’m current
 
 I believe that great technology should be both impactful and helpful, bridging the gap between innovation and human needs.
 
-Maybe too ambitious for my current abilities  
-But as Tony Stark said:  
+Maybe too ambitious for my current abilities,  
+but as Tony Stark said:  
 **“Sometimes you gotta run before you can walk.”**
+
+<br>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-fe428e?style=for-the-badge&labelColor=141321)](https://www.linkedin.com/in/nicole-barreto28)
 
 <br clear="both"/>
 
 ---
 
-## My Socials:
-<a href="https://www.linkedin.com/in/nicole-barreto28">
-  <img src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" width="45" alt="LinkedIn">
-</a>
+<div align="center">
 
+## Tech Stack <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="32" />
 
-## Tech Stack <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="40" />
+**Languages**  
+![Python](https://img.shields.io/badge/Python-141321?style=for-the-badge&logo=python&logoColor=3776AB)
+![Java](https://img.shields.io/badge/Java-141321?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
+![C](https://img.shields.io/badge/C-141321?style=for-the-badge&logo=c&logoColor=A8B9CC)
+![C++](https://img.shields.io/badge/C++-141321?style=for-the-badge&logo=c%2B%2B&logoColor=00599C)
+![Haskell](https://img.shields.io/badge/Haskell-141321?style=for-the-badge&logo=haskell&logoColor=5e5086)
+![Bash](https://img.shields.io/badge/Bash-141321?style=for-the-badge&logo=gnubash&logoColor=white)
 
-### 👩‍💻 Languages & Frameworks:
-![Python](https://img.shields.io/badge/Python-3776AB.svg?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Haskell](https://img.shields.io/badge/Haskell-5e5086.svg?style=for-the-badge&logo=haskell&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011.svg?style=for-the-badge&logo=gnubash&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20.svg?style=for-the-badge&logo=django&logoColor=white)
+**AI, Backend & Automation**  
+![Anthropic](https://img.shields.io/badge/Anthropic-141321?style=for-the-badge&logo=anthropic&logoColor=D97757)
+![Django](https://img.shields.io/badge/Django-141321?style=for-the-badge&logo=django&logoColor=44B78B)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-141321?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![MongoDB](https://img.shields.io/badge/MongoDB-141321?style=for-the-badge&logo=mongodb&logoColor=4EA94B)
+![MSAL](https://img.shields.io/badge/MSAL-141321?style=for-the-badge&logoColor=0078D4)
+![Power Automate](https://img.shields.io/badge/Power_Automate-141321?style=for-the-badge&logoColor=0066FF)
+![Chromium](https://img.shields.io/badge/Chromium-141321?style=for-the-badge&logo=chromium&logoColor=4285F4)
+![Selenium](https://img.shields.io/badge/Selenium-141321?style=for-the-badge&logo=selenium&logoColor=43B02A)
+![Cypress](https://img.shields.io/badge/Cypress-141321?style=for-the-badge&logo=cypress&logoColor=69D3A7)
 
-### ⚙️ Dev Tools & Databases:
-![Docker](https://img.shields.io/badge/Docker-2496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032.svg?style=for-the-badge&logo=git&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/VSCode-007ACC.svg?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![PyCharm](https://img.shields.io/badge/PyCharm-000000.svg?style=for-the-badge&logo=PyCharm&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080.svg?style=for-the-badge&logo=latex&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A.svg?style=for-the-badge&logo=selenium&logoColor=white)
-![Cypress](https://img.shields.io/badge/Cypress-17202C.svg?style=for-the-badge&logo=cypress&logoColor=white)
-
-### 🧰 Other Tools:
-![Notion](https://img.shields.io/badge/Notion-000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC.svg?style=for-the-badge&logo=canva&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+**Tools & Design**  
+![Docker](https://img.shields.io/badge/Docker-141321?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Git](https://img.shields.io/badge/Git-141321?style=for-the-badge&logo=git&logoColor=F05032)
+![VSCode](https://img.shields.io/badge/VSCode-141321?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
+![PyCharm](https://img.shields.io/badge/PyCharm-141321?style=for-the-badge&logo=PyCharm&logoColor=21D789)
+![LaTeX](https://img.shields.io/badge/LaTeX-141321?style=for-the-badge&logo=latex&logoColor=008080)
+![Figma](https://img.shields.io/badge/Figma-141321?style=for-the-badge&logo=figma&logoColor=F24E1E)
+![Canva](https://img.shields.io/badge/Canva-141321?style=for-the-badge&logo=canva&logoColor=00C4CC)
+![Notion](https://img.shields.io/badge/Notion-141321?style=for-the-badge&logo=notion&logoColor=white)
 
 ---
 
 ## 📊 My GitHub Stats
 
-
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nicki-28&theme=radical)
-![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=Nicki-28&theme=radical)
-![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Nicki-28&theme=radical&utcOffset=8)
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nicki-28&theme=radical)
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Nicki-28&theme=radical)
+![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Nicki-28&theme=radical&utcOffset=8)
 
 ---
 
-## Enjoy this random dev quote :)
+### Enjoy this random dev quote :)
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+</div>
